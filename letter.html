@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5ebdd">
+
+    <title>A Christmas Letter | The Keepsake Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&family=Italianno&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="editor.css">
+</head>
+
+<body class="letter-page">
+
+    <header class="site-header" id="siteNavbar">
+        <a href="index.html" class="logo">
+            The Keepsake Studio <span>♡</span>
+        </a>
+        <a href="index.html" class="back-link">← Home</a>
+    </header>
+
+    <main class="letter-view">
+
+        <div class="letter-view-intro">
+            <p class="letter-eyebrow">✦ A little something made with love ✦</p>
+            <p class="letter-view-subtitle" id="letterViewSubtitle">Your Christmas keepsake</p>
+        </div>
+
+        <!-- SHARE PANEL (shown when creator saves/updates or clicks Share link) -->
+        <section class="share-panel" id="sharePanel" aria-label="Shareable letter link">
+            <p class="share-panel-eyebrow">✦ Shareable Keepsake Link ✦</p>
+            <h2 id="sharePanelTitle">Your letter is ready to share ♡</h2>
+            <p class="share-panel-sub">Anyone with this link can open and read your letter — no account needed.</p>
+
+            <div class="share-url-row">
+                <input
+                    type="text"
+                    id="shareUrlInput"
+                    readonly
+                    aria-label="Unique shareable letter URL"
+                >
+                <button type="button" id="copyShareLinkBtn" class="share-copy-btn">
+                    Copy link
+                </button>
+                <button type="button" id="nativeShareBtn" class="share-native-btn">
+                    Share
+                </button>
+            </div>
+
+            <p class="share-local-note" id="shareLocalNote">
+                Your letter is safely saved in the cloud! Because you are previewing on a local address, send the link after publishing your site (e.g., GitHub Pages, Netlify, or Vercel) so others can open it on their devices.
+            </p>
+
+            <div class="creator-controls">
+                <div class="creator-recovery-box">
+                    <p class="creator-controls-label">Private creator access</p>
+                    <p class="creator-controls-hint">
+                        Save this private recovery link to edit or revoke this letter from another browser. Never share it with recipients.
+                    </p>
+                    <div class="creator-controls-actions">
+                        <button type="button" id="copyRecoveryLinkBtn" class="creator-secondary-btn">
+                            🔑 Copy private recovery link
+                        </button>
+                        <button type="button" id="revokeLetterBtn" class="creator-revoke-btn">
+                            ✕ Revoke share link
+                        </button>
+                    </div>
+                    <p class="creator-action-status" id="creatorActionStatus" role="status"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- LOADING STATE -->
+        <div class="letter-loading" id="letterLoading" role="status">
+            Unfolding your keepsake letter...
+        </div>
+
+        <article class="letter-paper" id="savedLetter">
+
+            <span class="paper-corner tl" aria-hidden="true">✦</span>
+            <span class="paper-corner tr" aria-hidden="true">✦</span>
+            <span class="paper-corner bl" aria-hidden="true">✦</span>
+            <span class="paper-corner br" aria-hidden="true">✦</span>
+
+            <div class="paper-postmark" id="savedPostmark" aria-hidden="true">
+                <span>DEC</span>
+                <strong>25</strong>
+                <span>2026</span>
+            </div>
+
+            <div id="savedDecorations"></div>
+
+            <div class="paper-top-decoration" aria-hidden="true">✧ ❄ ✧</div>
+
+            <p class="paper-label">A LITTLE CHRISTMAS SURPRISE</p>
+
+            <h1 id="savedTitle">A Christmas Letter</h1>
+
+            <p id="savedRecipient">Dear someone,</p>
+
+            <div class="saved-photo-frame" id="savedPhotoFrame">
+                <img id="savedPhoto" alt="A special memory">
+            </div>
+
+            <div id="savedMessage">
+                Your Christmas message will appear here.
+            </div>
+
+            <p id="savedSender">With love ♡</p>
+
+            <div class="paper-wax-seal" id="savedWaxSeal" aria-hidden="true">♡</div>
+
+            <div class="paper-bottom-decoration" id="savedFooterLabel">
+                Merry Christmas · 2026
+            </div>
+
+            <div class="letter-empty-cta" id="letterEmptyCta">
+                <a href="editor.html" class="create-button">
+                    Create your Christmas letter <span aria-hidden="true">→</span>
+                </a>
+            </div>
+
+        </article>
+
+        <div class="letter-actions" id="letterActions">
+            <button type="button" id="toggleShareBtn" class="letter-action-btn primary" hidden>
+                ♡ Share link
+            </button>
+            <a href="editor.html?edit=1" id="editLetterBtn" class="letter-action-btn" hidden>
+                ✎ Edit this letter
+            </a>
+            <button type="button" id="printLetterBtn" class="letter-action-btn">
+                ⎙ Download / Print PDF
+            </button>
+            <a href="editor.html" id="createNewBtn" class="letter-action-btn">
+                ✦ Create your own letter
+            </a>
+        </div>
+
+        <p class="letter-footer">
+            Made with love at The Keepsake Studio · Christmas 2026 ♡
+        </p>
+
+    </main>
+
+    <script src="supabase-config.js"></script>
+    <script src="letter.js"></script>
+</body>
+</html>

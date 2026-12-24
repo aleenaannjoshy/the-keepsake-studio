@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5ebdd">
+    <meta name="description" content="The Keepsake Studio — create beautiful vintage digital letters and keepsakes for the people you love.">
+
+    <title>The Keepsake Studio ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600&family=Italianno&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar" id="siteNavbar">
+        <a href="index.html" class="logo">
+            The Keepsake Studio <span>♡</span>
+        </a>
+
+        <nav aria-label="Primary navigation">
+            <a href="#experiences">Explore</a>
+            <a href="#about" class="hide-mobile">Our story</a>
+            <a href="editor.html" class="nav-cta">Write a letter</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    <span>✦</span> Christmas 2026 Collection <span>✦</span>
+                </p>
+
+                <h1>
+                    Some moments<br>
+                    deserve to be <em>kept.</em>
+                </h1>
+
+                <p class="hero-description">
+                    Turn your favourite photographs, little memories and
+                    heartfelt words into a vintage keepsake letter for someone
+                    who matters — crafted slowly, kept forever.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="editor.html" class="create-button">
+                        Write a Christmas letter <span aria-hidden="true">→</span>
+                    </a>
+                    <a href="#experiences" class="secondary-button">
+                        Explore keepsakes
+                    </a>
+                </div>
+
+                <p class="hero-note">
+                    Made with love, meant to be remembered.
+                </p>
+
+            </div>
+
+            <div class="hero-decoration" aria-hidden="true">
+                <div class="collage-halo"></div>
+
+                <!-- Pressed pine sprigs (pure inline SVG, no external image needed) -->
+                <svg class="hero-sprig" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M62 142C60 105 56 62 48 18" stroke="#465e49" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M58 118C42 108 28 104 16 105" stroke="#4d6850" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M57 104C40 92 26 84 12 82" stroke="#3c523f" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M55 88C39 74 28 65 18 60" stroke="#4d6850" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M53 70C40 56 32 45 25 36" stroke="#3c523f" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M51 50C42 39 36 30 33 20" stroke="#4d6850" stroke-width="1.4" stroke-linecap="round"/>
+                    <path d="M58 116C74 106 88 101 102 100" stroke="#4d6850" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M57 100C73 88 86 79 98 76" stroke="#3c523f" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M55 82C69 68 80 58 90 52" stroke="#4d6850" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M52 62C64 49 72 39 78 30" stroke="#3c523f" stroke-width="1.6" stroke-linecap="round"/>
+                    <circle cx="48" cy="112" r="4" fill="#8f2d3b"/>
+                    <circle cx="62" cy="108" r="3.6" fill="#702330"/>
+                    <circle cx="56" cy="120" r="3.4" fill="#a23b49"/>
+                </svg>
+
+                <svg class="hero-sprig-right" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M62 142C60 105 56 62 48 18" stroke="#465e49" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M58 118C42 108 28 104 16 105" stroke="#4d6850" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M57 104C40 92 26 84 12 82" stroke="#3c523f" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M55 88C39 74 28 65 18 60" stroke="#4d6850" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M53 70C40 56 32 45 25 36" stroke="#3c523f" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M58 116C74 106 88 101 102 100" stroke="#4d6850" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M57 100C73 88 86 79 98 76" stroke="#3c523f" stroke-width="1.8" stroke-linecap="round"/>
+                    <path d="M55 82C69 68 80 58 90 52" stroke="#4d6850" stroke-width="1.6" stroke-linecap="round"/>
+                    <circle cx="52" cy="96" r="3.5" fill="#b2874b"/>
+                    <circle cx="62" cy="90" r="3" fill="#c9a56d"/>
+                </svg>
+
+                <!-- Polaroid memory peek -->
+                <div class="hero-polaroid">
+                    <div class="polaroid-art">Dec 25</div>
+                    <span class="polaroid-caption">winter memories ♡</span>
+                </div>
+
+                <!-- Main vintage envelope -->
+                <div class="envelope">
+                    <div class="envelope-ribbon"></div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-stamp">
+                        <b>❄</b>
+                        DEC<br>2026
+                    </div>
+                    <span class="envelope-label">With love</span>
+                    <span class="envelope-sublabel">Christmas Edition</span>
+                    <div class="wax-seal">♡</div>
+                </div>
+
+                <!-- Little scrapbook ticket -->
+                <div class="hero-ticket">
+                    <span class="ticket-icon">✉</span>
+                    <div>
+                        <strong>Heirloom Stationery</strong>
+                        Add photos, fonts &amp; stickers
+                    </div>
+                </div>
+
+                <span class="decoration-star star-one">✧</span>
+                <span class="decoration-star star-two">✦</span>
+                <span class="decoration-star star-three">✧</span>
+            </div>
+
+        </section>
+
+        <!-- HOW IT WORKS STRIP -->
+        <section class="process-strip reveal" aria-label="How it works">
+            <div class="process-item">
+                <span class="process-num">I</span>
+                <div>
+                    <h3>Write from the heart</h3>
+                    <p>Personalise your title, message, signature, and vintage typeface.</p>
+                </div>
+            </div>
+            <div class="process-item">
+                <span class="process-num">II</span>
+                <div>
+                    <h3>Decorate your page</h3>
+                    <p>Pick archival paper, tape in a favourite photo, and arrange stickers.</p>
+                </div>
+            </div>
+            <div class="process-item">
+                <span class="process-num">III</span>
+                <div>
+                    <h3>Save &amp; keep it close</h3>
+                    <p>Open your finished keepsake letter or print it as a PDF gift.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCES -->
+        <section class="how-it-works" id="experiences">
+
+            <div class="ornament-divider">✧</div>
+
+            <p class="eyebrow">A little something for everyone</p>
+
+            <h2>What would you like to create?</h2>
+
+            <p class="section-description">
+                Every memory has a story. Give yours a quiet, beautiful place to stay.
+            </p>
+
+            <div class="steps">
+
+                <!-- CHRISTMAS LETTER -->
+                <article class="experience-card christmas-card is-featured reveal">
+
+                    <span class="card-badge">Open Now</span>
+
+                    <div class="experience-art">
+                        <span class="art-decoration">✧</span>
+                        <div class="mini-envelope">
+                            <span>With love</span>
+                            <b>♡</b>
+                        </div>
+                        <span class="art-decoration">❄</span>
+                    </div>
+
+                    <div class="experience-info">
+                        <span class="card-number">01 · The season of giving</span>
+
+                        <h3>Christmas letters</h3>
+
+                        <p>
+                            A heartfelt Christmas wish wrapped in warm paper,
+                            a treasured photograph, vintage typography and stickers.
+                        </p>
+
+                        <a href="editor.html" class="card-cta">
+                            Create your letter <span aria-hidden="true">→</span>
+                        </a>
+                    </div>
+
+                </article>
+
+                <!-- YEAR RECAP -->
+                <article class="experience-card memories-card reveal">
+
+                    <div class="experience-art">
+                        <span class="art-decoration">✦</span>
+
+                        <div class="mini-photo photo-one">
+                            <span>our moments</span>
+                        </div>
+
+                        <div class="mini-photo photo-two">
+                            <span>♡</span>
+                        </div>
+
+                        <span class="art-decoration">✧</span>
+                    </div>
+
+                    <div class="experience-info">
+                        <span class="card-number">02 · A year to remember</span>
+
+                        <h3>A year in memories</h3>
+
+                        <p>
+                            Favourite photographs, quiet milestones and unforgettable
+                            moments, gathered inside one scrapbook keepsake.
+                        </p>
+
+                        <span class="coming-soon">Coming soon</span>
+                    </div>
+
+                </article>
+
+                <!-- JUST BECAUSE -->
+                <article class="experience-card surprise-card reveal">
+
+                    <div class="experience-art">
+                        <span class="art-decoration">✧</span>
+
+                        <div class="mini-gift">
+                            <div class="gift-ribbon"></div>
+                            <span>♡</span>
+                        </div>
+
+                        <span class="art-decoration">✦</span>
+                    </div>
+
+                    <div class="experience-info">
+                        <span class="card-number">03 · Just because</span>
+
+                        <h3>A little surprise</h3>
+
+                        <p>
+                            An appreciation note, a little love letter or a gentle
+                            reminder crafted for someone you adore.
+                        </p>
+
+                        <span class="coming-soon">Coming soon</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+            <div class="about-frame reveal">
+                <div class="ornament-divider">♡</div>
+                <p>
+                    “Not everything meaningful needs to be grand.
+                    Sometimes, a photograph, a few honest words and a warm memory
+                    are more than enough.”
+                </p>
+                <span>For the people and moments that matter.</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <span class="footer-script">The Keepsake Studio</span>
+        <p>© 2026 The Keepsake Studio · Crafted with warmth &amp; ♡</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

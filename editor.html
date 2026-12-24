@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5ebdd">
+
+    <title>The Keepsake Studio · Christmas Letter ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&family=Italianno&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="editor.css">
+</head>
+
+<body class="editor-page">
+
+    <header class="navbar" id="siteNavbar">
+        <a href="index.html" class="logo">
+            The Keepsake Studio <span>♡</span>
+        </a>
+
+        <a href="index.html" class="back-link">← Back home</a>
+    </header>
+
+    <main class="editor-container">
+
+        <section class="editor-heading">
+            <p class="eyebrow">✦ Christmas 2026 Letter Atelier ✦</p>
+            <h1>Make it personal.</h1>
+            <p>Craft a vintage keepsake filled with your words, a favourite photograph, and delicate scrapbook touches.</p>
+        </section>
+
+        <div class="editing-banner" id="editingBanner" role="status">
+            <span>✎ Editing your shared letter — saving updates the <strong>same share link</strong>.</span>
+            <a href="editor.html">Start a fresh letter instead</a>
+        </div>
+
+        <div class="editor-layout">
+
+            <!-- LEFT: EDITING PANEL -->
+            <section class="editing-panel" aria-label="Letter customisation panel">
+
+                <span class="panel-step">Step I · Your words</span>
+                <h2>Let's make something special.</h2>
+
+                <label for="recipient">To someone special</label>
+                <input
+                    type="text"
+                    id="recipient"
+                    placeholder="My favourite person..."
+                    maxlength="80"
+                >
+
+                <label for="letterTitle">Letter title</label>
+                <input
+                    type="text"
+                    id="letterTitle"
+                    placeholder="A little Christmas letter..."
+                    maxlength="90"
+                >
+
+                <label for="letterMessage">Your message</label>
+                <textarea
+                    id="letterMessage"
+                    rows="7"
+                    maxlength="10000"
+                    placeholder="Dear someone special...&#10;&#10;Write your heart out here ♡"
+                ></textarea>
+
+                <label for="sender">With love,</label>
+                <input
+                    type="text"
+                    id="sender"
+                    placeholder="Your name..."
+                    maxlength="80"
+                >
+
+                <label for="letterFont">Choose your letter font</label>
+                <select id="letterFont">
+                    <option value="'Cormorant Garamond', Georgia, serif">Vintage Serif</option>
+                    <option value="'Playfair Display', Georgia, serif">Classic Editorial</option>
+                    <option value="'Caveat', 'Brush Script MT', cursive">Warm Handwritten</option>
+                    <option value="'Italianno', 'Brush Script MT', cursive">Romantic Script</option>
+                    <option value="'Courier Prime', 'Courier New', monospace">Old Typewriter</option>
+                    <option value="'DM Sans', Arial, sans-serif">Simple Modern</option>
+                </select>
+
+                <div class="editor-divider"></div>
+
+                <span class="panel-step">Step II · Archival stationery</span>
+                <h2>Choose your paper</h2>
+
+                <div class="paper-options" role="group" aria-label="Paper themes">
+                    <button type="button" class="paper-choice active" data-paper="cream">
+                        Warm Cream
+                    </button>
+
+                    <button type="button" class="paper-choice" data-paper="parchment">
+                        Aged Parchment
+                    </button>
+
+                    <button type="button" class="paper-choice" data-paper="rose">
+                        Dusty Rose
+                    </button>
+
+                    <button type="button" class="paper-choice" data-paper="green">
+                        Pine Forest
+                    </button>
+                </div>
+
+                <div class="editor-divider"></div>
+
+                <span class="panel-step">Step III · Treasured memory</span>
+                <h2>Add your photograph</h2>
+
+                <div class="photo-controls">
+                    <label for="photoUpload" class="upload-button">
+                        ＋ Upload a photograph
+                    </label>
+                    <button type="button" id="removePhoto" class="remove-photo-button">
+                        × Remove photo
+                    </button>
+                </div>
+
+                <input
+                    type="file"
+                    id="photoUpload"
+                    accept="image/*"
+                    hidden
+                >
+
+                <div id="turnstileContainer" class="turnstile-container" hidden></div>
+
+                <p class="helper-text">
+                    Pinned neatly inside a Polaroid frame with washi tape. Larger images are gently resized and stored privately for your recipients.
+                </p>
+
+                <div class="editor-divider"></div>
+
+                <span class="panel-step">Step IV · Scrapbook accents</span>
+                <h2>Little decorations</h2>
+
+                <div class="decoration-groups">
+
+                    <div>
+                        <p class="decoration-group-title">Love &amp; ribbons</p>
+                        <div class="decoration-options">
+                            <button type="button" class="decoration-button" data-decoration="♡" aria-label="Heart outline sticker">♡</button>
+                            <button type="button" class="decoration-button" data-decoration="♥" aria-label="Solid heart sticker">♥</button>
+                            <button type="button" class="decoration-button" data-decoration="💌" aria-label="Love letter sticker">💌</button>
+                            <button type="button" class="decoration-button" data-decoration="💗" aria-label="Growing heart sticker">💗</button>
+                            <button type="button" class="decoration-button" data-decoration="🧸" aria-label="Teddy bear sticker">🧸</button>
+                            <button type="button" class="decoration-button" data-decoration="🎀" aria-label="Ribbon bow sticker">🎀</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="decoration-group-title">Botanical &amp; vintage</p>
+                        <div class="decoration-options">
+                            <button type="button" class="decoration-button" data-decoration="🌷" aria-label="Tulip sticker">🌷</button>
+                            <button type="button" class="decoration-button" data-decoration="🌸" aria-label="Blossom sticker">🌸</button>
+                            <button type="button" class="decoration-button" data-decoration="🌼" aria-label="Daisy sticker">🌼</button>
+                            <button type="button" class="decoration-button" data-decoration="🍒" aria-label="Cherries sticker">🍒</button>
+                            <button type="button" class="decoration-button" data-decoration="🍓" aria-label="Strawberry sticker">🍓</button>
+                            <button type="button" class="decoration-button" data-decoration="🦋" aria-label="Butterfly sticker">🦋</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="decoration-group-title">Little sparkles</p>
+                        <div class="decoration-options">
+                            <button type="button" class="decoration-button" data-decoration="✧" aria-label="Outline sparkle sticker">✧</button>
+                            <button type="button" class="decoration-button" data-decoration="✦" aria-label="Solid sparkle sticker">✦</button>
+                            <button type="button" class="decoration-button" data-decoration="✨" aria-label="Sparkles sticker">✨</button>
+                            <button type="button" class="decoration-button" data-decoration="⭐" aria-label="Star sticker">⭐</button>
+                            <button type="button" class="decoration-button" data-decoration="☁️" aria-label="Cloud sticker">☁️</button>
+                            <button type="button" class="decoration-button" data-decoration="🌙" aria-label="Moon sticker">🌙</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="decoration-group-title">Christmas</p>
+                        <div class="decoration-options">
+                            <button type="button" class="decoration-button" data-decoration="❄️" aria-label="Snowflake sticker">❄️</button>
+                            <button type="button" class="decoration-button" data-decoration="🎄" aria-label="Christmas tree sticker">🎄</button>
+                            <button type="button" class="decoration-button" data-decoration="🕯️" aria-label="Candle sticker">🕯️</button>
+                            <button type="button" class="decoration-button" data-decoration="🔔" aria-label="Bell sticker">🔔</button>
+                            <button type="button" class="decoration-button" data-decoration="🍪" aria-label="Cookie sticker">🍪</button>
+                            <button type="button" class="decoration-button" data-decoration="🧦" aria-label="Stocking sticker">🧦</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="helper-text">
+                    Pick a sticker below, then click anywhere on your letter to place it. Click again to stop placing. ♡
+                </p>
+
+                <div id="decorationTray" class="decoration-tray" aria-live="polite">
+                    Choose a little decoration to begin decorating your letter.
+                </div>
+
+                <button type="button" id="clearDecorationBrush" class="clear-brush-button">
+                    × Stop placing stickers
+                </button>
+
+            </section>
+
+            <div
+                class="panel-resizer"
+                id="panelResizer"
+                role="separator"
+                aria-label="Resize editor panels"
+                aria-orientation="vertical"
+                tabindex="0"
+                title="Drag to resize panels · double-click to reset"
+            >
+                <span></span>
+            </div>
+
+            <!-- RIGHT: LIVE PREVIEW -->
+            <section class="preview-panel" aria-label="Live letter preview">
+
+                <div class="preview-heading">
+                    <span>YOUR LETTER PREVIEW</span>
+                    <span class="preview-live-dot">LIVE</span>
+                </div>
+
+                <article class="letter-paper" id="letterPaper">
+
+                    <span class="paper-corner tl" aria-hidden="true">✦</span>
+                    <span class="paper-corner tr" aria-hidden="true">✦</span>
+                    <span class="paper-corner bl" aria-hidden="true">✦</span>
+                    <span class="paper-corner br" aria-hidden="true">✦</span>
+
+                    <div class="paper-postmark" aria-hidden="true">
+                        <span>DEC</span>
+                        <strong>25</strong>
+                        <span>2026</span>
+                    </div>
+
+                    <div class="paper-top-decoration" aria-hidden="true">✧ ❄ ✧</div>
+
+                    <p class="paper-label">A LITTLE CHRISTMAS SURPRISE</p>
+
+                    <h2 id="previewTitle">
+                        A Christmas letter for you
+                    </h2>
+
+                    <p class="preview-recipient" id="previewRecipient">
+                        To someone special ♡
+                    </p>
+
+                    <div class="preview-photo" id="previewPhoto">
+                        <span>Your photograph will appear here</span>
+                    </div>
+
+                    <div class="preview-message" id="previewMessage">
+                        Your beautiful Christmas message will appear here...
+                    </div>
+
+                    <div class="preview-decorations" id="previewDecorations"></div>
+
+                    <p class="preview-signature" id="previewSender">
+                        With love, ♡
+                    </p>
+
+                    <div class="paper-wax-seal" aria-hidden="true">♡</div>
+
+                    <div class="paper-bottom-decoration">
+                        Merry Christmas · 2026
+                    </div>
+
+                </article>
+
+                <div class="sticker-toolbar" id="stickerToolbar" aria-label="Selected sticker tools">
+                    <span class="toolbar-label">EDIT YOUR STICKER</span>
+                    <button type="button" id="stickerBack" title="Send backward" aria-label="Send backward">↓ Back</button>
+                    <button type="button" id="stickerForward" title="Bring forward" aria-label="Bring forward">↑ Front</button>
+                    <button type="button" id="stickerDuplicate" title="Duplicate sticker" aria-label="Duplicate">▣ Copy</button>
+                    <button type="button" id="stickerDelete" title="Delete sticker" aria-label="Delete">⌫ Delete</button>
+                    <span class="toolbar-hint">Drag to move · pull corners to resize · turn the top pin to rotate ♡</span>
+                </div>
+
+                <div id="saveStatus" class="save-status" role="alert"></div>
+
+                <p class="preview-note">
+                    A little letter, made with love.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="supabase-config.js"></script>
+    <script src="editor.js"></script>
+
+</body>
+</html>

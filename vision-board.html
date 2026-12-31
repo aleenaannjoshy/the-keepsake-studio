@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f2dcd6">
+    <meta name="description" content="Vision Board Studio by The Keepsake Studio — design 2027 or anytime vision boards with vintage scrapbook aesthetics, Polaroids, stickers, and affirmations.">
+
+    <title>Vision Board Studio | The Keepsake Studio ♡</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@400;500;600&family=Italianno&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="vision-board.css">
+</head>
+
+<body class="vision-board-page" data-vb-theme="vintage">
+
+    <header class="navbar" id="siteNavbar">
+        <a href="index.html" class="logo">
+            The Keepsake Studio <span>♡</span>
+        </a>
+
+        <nav aria-label="Vision Board navigation">
+            <a href="index.html" class="back-link">← Back home</a>
+            <a href="editor.html" class="hide-mobile">Christmas Letters</a>
+        </nav>
+    </header>
+
+    <!-- =================================================
+         LANDING & VISUAL SETUP VIEW
+    ================================================= -->
+    <main id="vbLanding" class="vb-landing">
+
+        <!-- HERO: VISUAL COLLAGE SHOWCASE + SHORT HEADLINE -->
+        <section class="vb-hero">
+            <div class="vb-hero-copy">
+                <span class="vb-eyebrow-pill">✦ Vision Board Studio</span>
+                <h1>Pin your <em>2027</em><br>scrapbook dreams.</h1>
+                <p class="vb-hero-desc">A tactile, Pinterest-inspired studio for Polaroids, pressed florals, washi tape &amp; quiet intentions.</p>
+
+                <div class="vb-hero-cta-row">
+                    <button type="button" id="vbStartBtn" class="vb-start-cta">
+                        Start Creating <span aria-hidden="true">→</span>
+                    </button>
+                    <button type="button" id="vbResumeBtn" class="vb-resume-cta" hidden>
+                        Resume Saved Board ✦
+                    </button>
+                </div>
+                <div class="vb-resume-banner" id="vbResumeBanner" hidden aria-live="polite">
+                    <span>✦ Saved board found in this browser</span>
+                </div>
+            </div>
+
+            <!-- SAMPLE VISION BOARD COLLAGE VISUAL -->
+            <div class="vb-hero-collage" aria-hidden="true">
+                <div class="vb-collage-board">
+                    <div class="vb-collage-washi vb-washi-top"></div>
+                    <div class="vb-collage-washi vb-washi-side"></div>
+
+                    <!-- Polaroid 1: Slow Mornings -->
+                    <div class="vb-collage-polaroid vb-pol-1">
+                        <div class="vb-pol-img vb-pol-art-1">
+                            <svg viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="160" height="130" fill="#f3ddd6"/>
+                                <circle cx="118" cy="36" r="22" fill="#f4b89c" fill-opacity="0.75"/>
+                                <path d="M0 95 Q42 74 84 92 T160 88 V130 H0 Z" fill="#9fb09d" fill-opacity="0.6"/>
+                                <path d="M0 108 Q50 96 105 110 T160 104 V130 H0 Z" fill="#6d2632" fill-opacity="0.22"/>
+                                <rect x="52" y="54" width="44" height="38" rx="6" fill="#fffbf4" stroke="#6d2632" stroke-width="2"/>
+                                <path d="M96 62 H102 C106 62 108 65 108 69 C108 73 106 76 102 76 H96" stroke="#6d2632" stroke-width="2"/>
+                                <path d="M66 44 C64 38 69 35 67 30 M79 44 C77 38 82 35 80 30" stroke="#ae8347" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <span class="vb-pol-caption">slow mornings ♡</span>
+                    </div>
+
+                    <!-- Polaroid 2: Travel & Wonder -->
+                    <div class="vb-collage-polaroid vb-pol-2">
+                        <div class="vb-pol-img vb-pol-art-2">
+                            <svg viewBox="0 0 160 130" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="160" height="130" fill="#f8e5d8"/>
+                                <circle cx="44" cy="40" r="18" fill="#e6a78c" fill-opacity="0.7"/>
+                                <path d="M12 115 L58 58 L98 96 L126 68 L156 115 Z" fill="#c99997" fill-opacity="0.65"/>
+                                <path d="M0 118 Q60 102 160 115 V130 H0 Z" fill="#4e6953" fill-opacity="0.5"/>
+                                <circle cx="118" cy="36" r="16" stroke="#6d2632" stroke-width="1.5" stroke-dasharray="3 3"/>
+                            </svg>
+                        </div>
+                        <span class="vb-pol-caption">autumn in florence</span>
+                    </div>
+
+                    <!-- Torn Paper Note -->
+                    <div class="vb-collage-note">
+                        <span class="vb-note-stamp">CHAPTER · 2027</span>
+                        <p>I am building a life that feels like home to my soul.</p>
+                    </div>
+
+                    <!-- Postage Stamp -->
+                    <div class="vb-collage-stamp">
+                        <span>2027</span>
+                        <small>KEEPSAKE</small>
+                    </div>
+
+                    <!-- Pressed Flower & Bow -->
+                    <div class="vb-collage-sticker vb-stk-flower">✿</div>
+                    <div class="vb-collage-sticker vb-stk-sparkle">✦</div>
+                    <div class="vb-collage-tag">Romanticise your year</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPACT VISUAL STUDIO SELECTOR -->
+        <section class="vb-setup-dock" aria-label="Customize your board">
+
+            <div class="vb-dock-row">
+                <!-- 1. BOARD CHAPTER (2 VISUAL CARDS) -->
+                <div class="vb-dock-group">
+                    <span class="vb-dock-label">Chapter</span>
+                    <div class="vb-mode-grid" role="radiogroup" aria-label="Board timeframe">
+                        <button type="button" class="vb-visual-card is-selected" data-vb-mode="2027">
+                            <span class="vb-card-thumb vb-thumb-2027" aria-hidden="true">
+                                <span class="vb-mini-stamp">2027</span>
+                                <span class="vb-mini-pol"></span>
+                            </span>
+                            <span class="vb-card-meta">
+                                <strong>2027 Vision Board</strong>
+                                <small>New year intentions</small>
+                            </span>
+                        </button>
+
+                        <button type="button" class="vb-visual-card" data-vb-mode="anytime">
+                            <span class="vb-card-thumb vb-thumb-anytime" aria-hidden="true">
+                                <span class="vb-mini-stamp">∞</span>
+                                <span class="vb-mini-pol"></span>
+                            </span>
+                            <span class="vb-card-meta">
+                                <strong>Anytime Board</strong>
+                                <small>Timeless moodboard</small>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. LAYOUT (2 VISUAL CARDS) -->
+                <div class="vb-dock-group">
+                    <span class="vb-dock-label">Canvas Layout</span>
+                    <div class="vb-template-grid" role="radiogroup" aria-label="Board templates">
+                        <button type="button" class="vb-visual-card is-selected" data-vb-template="guided">
+                            <span class="vb-card-thumb vb-thumb-guided" aria-hidden="true">
+                                <span></span><span></span><span></span><span></span>
+                                <span></span><span></span><span></span><span></span>
+                            </span>
+                            <span class="vb-card-meta">
+                                <strong>Guided Collage</strong>
+                                <small>8 editable life vignettes</small>
+                            </span>
+                        </button>
+
+                        <button type="button" class="vb-visual-card" data-vb-template="blank">
+                            <span class="vb-card-thumb vb-thumb-blank" aria-hidden="true">
+                                <span class="vb-blank-sheet">✦</span>
+                            </span>
+                            <span class="vb-card-meta">
+                                <strong>Freeform Blank</strong>
+                                <small>Open scrapbook sheet</small>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. VISUAL THEME THUMBNAILS + TITLE -->
+            <div class="vb-dock-bottom">
+                <div class="vb-dock-themes">
+                    <span class="vb-dock-label">Aesthetic</span>
+                    <div class="vb-theme-grid" role="radiogroup" aria-label="Aesthetic themes">
+                        <button type="button" class="vb-theme-thumb is-selected" data-vb-theme-choice="vintage">
+                            <span class="vb-thumb-preview vb-prev-vintage" aria-hidden="true">
+                                <span class="vb-prev-tape"></span>
+                                <span class="vb-prev-card">Aa</span>
+                                <span class="vb-prev-dot"></span>
+                            </span>
+                            <strong>Vintage Scrapbook</strong>
+                        </button>
+
+                        <button type="button" class="vb-theme-thumb" data-vb-theme-choice="dreamy">
+                            <span class="vb-thumb-preview vb-prev-dreamy" aria-hidden="true">
+                                <span class="vb-prev-tape"></span>
+                                <span class="vb-prev-card">Aa</span>
+                                <span class="vb-prev-dot"></span>
+                            </span>
+                            <strong>Soft &amp; Dreamy</strong>
+                        </button>
+
+                        <button type="button" class="vb-theme-thumb" data-vb-theme-choice="minimalist">
+                            <span class="vb-thumb-preview vb-prev-minimalist" aria-hidden="true">
+                                <span class="vb-prev-tape"></span>
+                                <span class="vb-prev-card">Aa</span>
+                                <span class="vb-prev-dot"></span>
+                            </span>
+                            <strong>Minimalist</strong>
+                        </button>
+
+                        <button type="button" class="vb-theme-thumb" data-vb-theme-choice="academia">
+                            <span class="vb-thumb-preview vb-prev-academia" aria-hidden="true">
+                                <span class="vb-prev-tape"></span>
+                                <span class="vb-prev-card">Aa</span>
+                                <span class="vb-prev-dot"></span>
+                            </span>
+                            <strong>Dark Academia</strong>
+                        </button>
+
+                        <button type="button" class="vb-theme-thumb" data-vb-theme-choice="pinterest">
+                            <span class="vb-thumb-preview vb-prev-pinterest" aria-hidden="true">
+                                <span class="vb-prev-tape"></span>
+                                <span class="vb-prev-card">Aa</span>
+                                <span class="vb-prev-dot"></span>
+                            </span>
+                            <strong>Pinterest Moodboard</strong>
+                        </button>
+                    </div>
+                </div>
+
+                <label class="vb-title-dock" for="vbSetupTitle">
+                    <span class="vb-dock-label">Board Title</span>
+                    <input type="text" id="vbSetupTitle" maxlength="64" value="My 2027 Vision Board" placeholder="Give your board a title...">
+                </label>
+            </div>
+        </section>
+    </main>
+
+    <!-- =================================================
+         STUDIO WORKSPACE VIEW
+    ================================================= -->
+    <section id="vbStudio" class="vb-studio" hidden aria-label="Vision Board Studio workspace">
+
+        <!-- TOP STUDIO BAR -->
+        <div class="vb-toolbar">
+            <div class="vb-toolbar-left">
+                <button type="button" id="vbBackToSetupBtn" class="vb-tool-btn" title="Back to studio setup">
+                    ✦ Studio Home
+                </button>
+                <input type="text" id="vbBoardTitleInput" class="vb-title-input" maxlength="64" aria-label="Vision board title" value="My 2027 Vision Board">
+                <select id="vbThemeSelect" class="vb-select" aria-label="Board theme">
+                    <option value="vintage">Vintage Scrapbook</option>
+                    <option value="dreamy">Soft &amp; Dreamy</option>
+                    <option value="minimalist">Minimalist</option>
+                    <option value="academia">Dark Academia</option>
+                    <option value="pinterest">Pinterest Moodboard</option>
+                </select>
+                <span class="vb-autosave-pill" id="vbAutosaveStatus" role="status">Saved</span>
+            </div>
+
+            <div class="vb-toolbar-right">
+                <button type="button" id="vbUndoBtn" class="vb-tool-btn vb-icon-btn" title="Undo (Ctrl/Cmd+Z)" disabled>
+                    ↶ <span>Undo</span>
+                </button>
+                <button type="button" id="vbRedoBtn" class="vb-tool-btn vb-icon-btn" title="Redo (Ctrl/Cmd+Y)" disabled>
+                    ↷ <span>Redo</span>
+                </button>
+                <label class="vb-tool-btn vb-upload-btn" title="Upload photos from your device">
+                    🖼 Add Photo
+                    <input type="file" id="vbPhotoUpload" accept="image/*" multiple hidden>
+                </label>
+                <button type="button" id="vbSurpriseBtn" class="vb-tool-btn vb-surprise-btn" title="Add a curated element">
+                    ✧ Surprise
+                </button>
+                <button type="button" id="vbExportPngBtn" class="vb-btn-primary">
+                    ↓ PNG
+                </button>
+                <button type="button" id="vbExportPdfBtn" class="vb-btn-secondary">
+                    🖨 PDF
+                </button>
+            </div>
+        </div>
+
+        <div class="vb-workspace">
+            <!-- LEFT: VISUAL ASSET LIBRARY -->
+            <aside class="vb-library" aria-label="Creative Elements Library">
+                <div class="vb-library-header">
+                    <h2>Elements</h2>
+                    <span class="vb-lib-tip">Click or drag to board</span>
+                </div>
+
+                <div class="vb-search-wrap">
+                    <input type="search" id="vbSearchInput" placeholder="Search stickers, tape, quotes..." aria-label="Search creative elements">
+                </div>
+
+                <div class="vb-collection-tabs" role="tablist" aria-label="Element collections">
+                    <button type="button" class="vb-tab is-active" data-collection="affirmations" role="tab" aria-selected="true">Quotes</button>
+                    <button type="button" class="vb-tab" data-collection="stickers" role="tab" aria-selected="false">Stickers</button>
+                    <button type="button" class="vb-tab" data-collection="scrapbook" role="tab" aria-selected="false">Scrapbook</button>
+                    <button type="button" class="vb-tab" data-collection="text" role="tab" aria-selected="false">Text</button>
+                    <button type="button" class="vb-tab" data-collection="favorites" role="tab" aria-selected="false">★</button>
+                </div>
+
+                <div class="vb-category-pills" id="vbCategoryPills" aria-label="Category filters"></div>
+
+                <div class="vb-library-grid" id="vbLibraryGrid"></div>
+            </aside>
+
+            <!-- CENTER: CANVAS & CONTEXTUAL TOOLBAR -->
+            <div class="vb-canvas-column">
+                <!-- CONTEXTUAL INSPECTOR (HIDDEN UNTIL ELEMENT SELECTED) -->
+                <div class="vb-inspector" id="vbInspector" hidden aria-label="Selected element controls">
+                    <div class="vb-inspector-group">
+                        <span class="vb-inspector-title" id="vbInspectorTitle">Element</span>
+                        <button type="button" id="vbLayerBackBtn" class="vb-mini-btn" title="Send backward">↓</button>
+                        <button type="button" id="vbLayerFwdBtn" class="vb-mini-btn" title="Bring forward">↑</button>
+                        <button type="button" id="vbDuplicateBtn" class="vb-mini-btn" title="Duplicate (Ctrl/Cmd+D)">⧉</button>
+                        <button type="button" id="vbDeleteBtn" class="vb-mini-btn vb-danger-btn" title="Delete (Del)">✕</button>
+                    </div>
+
+                    <div class="vb-inspector-group vb-text-controls" id="vbTextControls" hidden>
+                        <input type="text" id="vbEditLabelInput" class="vb-edit-text-input vb-edit-label-input" placeholder="Category heading..." aria-label="Edit category heading" hidden>
+                        <input type="text" id="vbEditTextInput" class="vb-edit-text-input" placeholder="Edit text..." aria-label="Edit element text">
+                        <select id="vbFontSelect" class="vb-mini-select" aria-label="Font style">
+                            <option value="'Cormorant Garamond', Georgia, serif">Editorial Serif</option>
+                            <option value="'Playfair Display', Georgia, serif">Classic Display</option>
+                            <option value="'Courier Prime', 'Courier New', monospace">Typewriter</option>
+                            <option value="'Caveat', cursive">Handwritten</option>
+                            <option value="'Italianno', cursive">Romantic Script</option>
+                            <option value="'DM Sans', sans-serif">Clean Sans</option>
+                        </select>
+                        <select id="vbCardStyleSelect" class="vb-mini-select" aria-label="Card style">
+                            <option value="editorial">Editorial Card</option>
+                            <option value="typewriter">Typewriter Slip</option>
+                            <option value="handwritten">Handwritten Note</option>
+                            <option value="cutout">Magazine Cut-Out</option>
+                            <option value="plain">Plain Text</option>
+                        </select>
+                        <label class="vb-color-pick" title="Text colour">
+                            <span>Ink</span>
+                            <input type="color" id="vbTextColorInput" value="#352723">
+                        </label>
+                        <label class="vb-color-pick" title="Card background colour">
+                            <span>Paper</span>
+                            <input type="color" id="vbBgColorInput" value="#fffbf4">
+                        </label>
+                    </div>
+
+                    <div class="vb-inspector-group vb-tint-controls" id="vbTintControls" hidden>
+                        <label class="vb-color-pick" title="Accent colour">
+                            <span>Colour</span>
+                            <input type="color" id="vbAccentColorInput" value="#6d2632">
+                        </label>
+                        <label class="vb-opacity-pick">
+                            <span>Opacity</span>
+                            <input type="range" id="vbOpacityInput" min="0.25" max="1" step="0.05" value="1">
+                        </label>
+                    </div>
+
+                    <div class="vb-inspector-group vb-photo-controls" id="vbPhotoControls" hidden>
+                        <label class="vb-mini-btn" title="Replace this photo with your own image">
+                            📷 Replace Photo
+                            <input type="file" id="vbReplacePhotoInput" accept="image/*" hidden>
+                        </label>
+                        <select id="vbPhotoFrameSelect" class="vb-mini-select" aria-label="Photo frame style">
+                            <option value="polaroid">Polaroid Frame</option>
+                            <option value="clean">Magazine Print</option>
+                            <option value="rounded">Soft Rounded</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- CANVAS VIEWPORT -->
+                <div class="vb-canvas-viewport" id="vbCanvasViewport">
+                    <div class="vb-canvas-stage" id="vbCanvasStage">
+                        <div class="vb-board" id="vbBoard" data-vb-theme="vintage">
+                            <div class="vb-board-header" id="vbBoardHeader">
+                                <span class="vb-board-badge" id="vbBoardBadge">2027 VISION BOARD</span>
+                                <h3 class="vb-board-heading" id="vbBoardHeading">My 2027 Vision Board</h3>
+                            </div>
+                            <div class="vb-board-items" id="vbBoardItems"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="vb-canvas-hint">
+                    Drag elements from the left or click to add · Double-click any note or heading to edit · Drag corners to resize
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="vb-footer">
+        <span class="footer-script">The Keepsake Studio</span>
+        <p>© 2026 The Keepsake Studio · Vision Board Studio</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="vision-board-library.js"></script>
+    <script src="vision-board.js"></script>
+    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f288adf265be424782fec300eef7f69a"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

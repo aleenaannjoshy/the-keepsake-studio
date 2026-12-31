@@ -767,10 +767,10 @@ select:focus-visible,
 }
 
 .steps {
-    max-width: 1140px;
+    max-width: 980px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 28px;
     text-align: left;
     align-items: stretch;
@@ -829,6 +829,80 @@ select:focus-visible,
     background:
         radial-gradient(circle at 20% 20%, rgba(255, 251, 244, 0.7) 0%, transparent 50%),
         #efe4d4;
+}
+
+.vision-board-card .experience-art {
+    background:
+        radial-gradient(circle at 75% 22%, rgba(255, 251, 244, 0.72) 0%, transparent 52%),
+        #efe1dd;
+}
+
+.mini-board {
+    position: relative;
+    width: 174px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mini-board-polaroid {
+    width: 92px;
+    height: 104px;
+    background: #fffdf8;
+    border: 1px solid #d7c1a2;
+    padding: 8px 8px 24px;
+    box-shadow: 0 12px 22px rgba(68, 42, 24, 0.14);
+    transform: rotate(-7deg) translateX(-18px);
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mini-board-polaroid::before {
+    content: "";
+    position: absolute;
+    inset: 8px 8px 26px;
+    background: linear-gradient(135deg, #d7be8f 0%, #c99997 55%, #6d2632 100%);
+    opacity: 0.72;
+}
+
+.mini-board-polaroid span {
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-hand);
+    font-size: 14px;
+    color: var(--burgundy);
+}
+
+.mini-board-note {
+    position: absolute;
+    right: 6px;
+    bottom: 10px;
+    width: 96px;
+    padding: 12px 10px;
+    background: #fffaf0;
+    border: 1px solid #decbb0;
+    box-shadow: 0 10px 20px rgba(68, 42, 24, 0.12);
+    transform: rotate(6deg);
+    text-align: center;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mini-board-note span {
+    font-family: var(--font-script);
+    font-size: 22px;
+    color: var(--burgundy);
+    line-height: 1;
+}
+
+.vision-board-card:hover .mini-board-polaroid {
+    transform: rotate(-4deg) translateX(-22px) scale(1.03);
+}
+
+.vision-board-card:hover .mini-board-note {
+    transform: rotate(3deg) translateY(-3px) scale(1.03);
 }
 
 .memories-card .experience-art {
@@ -1252,19 +1326,21 @@ footer .footer-script {
 @media (max-width: 680px) {
     .navbar,
     .site-header {
-        padding: 14px 5%;
+        padding: 14px 4%;
     }
 
     .logo {
-        font-size: 21px;
+        font-size: 18px;
+        gap: 5px;
     }
 
     .navbar nav {
-        gap: 14px;
+        gap: 10px;
     }
 
     .navbar nav a {
-        font-size: 12px;
+        font-size: 11.5px;
+        white-space: nowrap;
     }
 
     .navbar nav a.hide-mobile {
@@ -1272,8 +1348,9 @@ footer .footer-script {
     }
 
     .navbar nav .nav-cta {
-        padding: 7px 13px;
-        font-size: 11.5px;
+        padding: 6px 11px;
+        font-size: 11px;
+        white-space: nowrap;
     }
 
     .hero-decoration {
